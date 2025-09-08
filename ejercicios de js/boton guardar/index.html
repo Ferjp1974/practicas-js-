@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Guardar nombre de usuario en localStorage y mostrar saludo personalizado" />
+    <meta name="author" content="Tu Nombre" />
+    <title>Botón Guardar - Prácticas de JavaScript</title>
+    <link rel="stylesheet" href="estilo.css" />
+</head>
+<body>
+    <main class="container">
+        <header>
+            <h1>Prácticas de JavaScript</h1>
+            <h2>Botón Guardar</h2>
+        </header>
+        <section aria-labelledby="input-label">
+            <label id="input-label" for="nombreInput" class="visually-hidden">Nombre de usuario</label>
+            <input
+                type="text"
+                id="nombreInput"
+                placeholder="Escribe tu nombre"
+                aria-describedby="saludo"
+                autocomplete="off"
+            />
+            <button id="guardarBtn" aria-label="Guardar nombre de usuario">Guardar</button>
+            <p id="saludo" role="status" aria-live="polite"></p>
+        </section>
+    </main>
+    <script src="main.js"></script>
+</body>
+</html>

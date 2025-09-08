@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Aplicación de lista de tareas con almacenamiento local" />
+    <meta name="author" content="Tu Nombre" />
+    <title>Lista de Tareas</title>
+    <link rel="stylesheet" href="estilo.css" />
+</head>
+<body>
+    <main class="container">
+        <header>
+            <h1>Lista de Tareas</h1>
+        </header>
+        <section class="task-input-section" aria-labelledby="input-section-heading">
+            <h2 id="input-section-heading" class="visually-hidden">Agregar Nueva Tarea</h2>
+            <div class="input-group">
+                <label for="taskInput" class="visually-hidden">Nueva tarea</label>
+                <input
+                    type="text"
+                    id="taskInput"
+                    placeholder="Escribe una nueva tarea"
+                    aria-describedby="task-feedback"
+                    autocomplete="off"
+                />
+                <button id="addTaskBtn" aria-label="Agregar tarea a la lista">Agregar Tarea</button>
+            </div>
+            <div id="task-feedback" role="status" aria-live="polite"></div>
+        </section>
+        <section class="task-list-section" aria-labelledby="list-section-heading">
+            <h2 id="list-section-heading" class="visually-hidden">Lista de Tareas</h2>
+            <ul id="taskList" aria-label="Lista de tareas pendientes"></ul>
+        </section>
+    </main>
+    <script src="main.js"></script>
+</body>
+</html>

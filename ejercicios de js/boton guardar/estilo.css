@@ -1,0 +1,125 @@
+/* Reset and base styles */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 20px;
+    color: #333;
+}
+
+h1, h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+    transition: color 0.3s ease;
+    background: none;
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: initial;
+}
+
+h1 {
+    font-size: 3rem;
+    color: #333;
+}
+
+h1:hover {
+    background: linear-gradient(90deg, #ff0000, #ff9900, #ffff00, #33ff00, #00ffff, #3300ff, #9900ff, #ff00cc);
+    background-size: 200% 200%;
+    animation: rainbow 1.5s linear infinite;
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: transparent;
+}
+
+h2 {
+    font-size: 2.25rem;
+    color: green;
+}
+
+h2:hover {
+    background: linear-gradient(90deg, #ff0000, #ff9900, #ffff00, #33ff00, #00ffff, #3300ff, #9900ff, #ff00cc);
+    background-size: 200% 200%;
+    animation: rainbow 1.5s linear infinite;
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: transparent;
+}
+
+input[type="text"] {
+    padding: 12px 16px;
+    margin: 10px 0;
+    border: 2px solid #df0fc3;
+    border-radius: 8px;
+    font-size: 1.2em;
+    background: #fff0fa;
+    color: #333;
+    box-shadow: 0 2px 8px rgba(223,15,195,0.08);
+    transition: border-color 0.3s, box-shadow 0.3s;
+    text-transform: capitalize;
+}
+
+input[type="text"]:focus {
+    border-color: #5cb85c;
+    box-shadow: 0 2px 12px rgba(92,184,92,0.15);
+}
+
+button {
+    padding: 10px 15px;
+    background-color: #5cb85c;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #d9534f;
+}
+
+p {
+    font-size: 1.5rem;
+    color: #df0fc3;
+    margin: 0;
+}
+
+/* Accessibility helper class */
+.visually-hidden {
+    position: absolute !important;
+    height: 1px; width: 1px;
+    overflow: hidden;
+    clip: rect(1px, 1px, 1px, 1px);
+    white-space: nowrap;
+}
+
+/* Responsive */
+@keyframes rainbow {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+@media (max-width: 480px) {
+    h1 {
+        font-size: 2.5rem;
+    }
+    h2 {
+        font-size: 1.75rem;
+    }
+    input[type="text"] {
+        font-size: 1em;
+    }
+    button {
+        font-size: 1em;
+        padding: 8px 12px;
+    }
+}

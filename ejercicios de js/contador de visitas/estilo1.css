@@ -1,0 +1,75 @@
+/* Reset and base styles */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f0f0f0;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 1rem;
+    color: #333;
+}
+
+h1 {
+    color: #0ad878ff;
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+    transition: color 0.3s ease;
+}
+
+h1:hover {
+    color: #ff5733;
+}
+
+.counter-section {
+    background: white;
+    padding: 1rem 2rem;
+    border-radius: 8px;
+    max-width: 400px;
+    margin: 0 auto;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.counter-display p {
+    line-height: 1.6;
+    font-size: 2rem;
+    color: #007bff;
+    margin: 0;
+}
+
+.counter-display p:hover {
+    color: #ff0000;
+}
+
+.info-text {
+    font-size: 1rem;
+    color: #555;
+    margin-top: 1rem;
+    text-align: center;
+}
+
+/* Accessibility helper class */
+.visually-hidden {
+    position: absolute !important;
+    height: 1px; width: 1px;
+    overflow: hidden;
+    clip: rect(1px, 1px, 1px, 1px);
+    white-space: nowrap;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+    h1 {
+        font-size: 2rem;
+    }
+    .counter-section {
+        padding: 1rem;
+        max-width: 100%;
+    }
+    .counter-display p {
+        font-size: 1.5rem;
+    }
+}

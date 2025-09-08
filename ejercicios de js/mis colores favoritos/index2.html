@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Aplicación para guardar y gestionar colores favoritos en localStorage" />
+    <meta name="author" content="Tu Nombre" />
+    <title>Mis Colores Favoritos</title>
+    <link rel="stylesheet" href="estilo2.css" />
+</head>
+<body>
+    <main class="container">
+        <header>
+            <h1>Mis Colores Favoritos</h1>
+        </header>
+        <section class="color-input-section" aria-labelledby="input-section-heading">
+            <h2 id="input-section-heading" class="visually-hidden">Agregar Nuevo Color</h2>
+            <div class="input-group">
+                <label for="colorInput" class="visually-hidden">Nombre del color</label>
+                <input
+                    type="text"
+                    id="colorInput"
+                    placeholder="Escribe el nombre del color"
+                    aria-describedby="color-feedback"
+                    autocomplete="off"
+                />
+                <button id="addColorBtn" aria-label="Agregar color a la lista">Agregar Color</button>
+            </div>
+            <div id="color-feedback" role="status" aria-live="polite"></div>
+        </section>
+        <section class="color-list-section" aria-labelledby="list-section-heading">
+            <h2 id="list-section-heading" class="visually-hidden">Lista de Colores Favoritos</h2>
+            <ul id="colorList" aria-label="Lista de colores favoritos"></ul>
+        </section>
+    </main>
+    <script src="main2.js"></script>
+</body>
+</html>

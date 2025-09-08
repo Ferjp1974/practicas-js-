@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contador de visitas simple que almacena el número de visitas en el navegador">
+    <meta name="author" content="Tu Nombre">
+    <title>Contador de Visitas</title>
+    <link rel="stylesheet" href="estilo1.css">
+</head>
+<body>
+    <main class="container">
+        <header>
+            <h1>Contador de Visitas</h1>
+        </header>
+        <section class="counter-section" aria-labelledby="counter-heading">
+            <h2 id="counter-heading" class="visually-hidden">Contador de Visitas</h2>
+            <div class="counter-display">
+                <p id="contador" aria-live="polite" aria-atomic="true">
+                    <span class="counter-label">Número de visitas:</span>
+                    <span class="counter-value">0</span>
+                </p>
+            </div>
+            <div class="counter-info">
+                <p class="info-text">Esta es tu visita número <span id="current-visit">0</span> a esta página.</p>
+            </div>
+        </section>
+    </main>
+    <script src="main1.js"></script>
+</body>
+</html>
